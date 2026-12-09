@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Alain Paunero — @alain8123 — Desarrollo multiplataforma · Gasteiz" width="100%" />
+  <img src="assets/banner-b.svg" alt="Alain Paunero — @alain8123 — Desarrollo multiplataforma · Gasteiz" width="100%" />
 </div>
 
 # 👋 Hola, soy Alain Paunero
